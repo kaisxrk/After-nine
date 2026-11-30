@@ -3,15 +3,32 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "ship": {
+        "fold_1": {
           "type": "collapsible",
           "settings": {
-            "title": "Shipping & returns"
+            "title": "Care & maintenance",
+            "content": "<ul><li><strong>Spot clean only:</strong> Gently clean with a soft, damp cloth and mild detergent. Avoid harsh scrubbing, particularly around the chainstitch embroidery and rope detailing.</li><li><strong>Air dry:</strong> Allow to dry naturally in a well-ventilated area. Avoid tumble drying, direct heat and prolonged exposure to sunlight.</li><li><strong>Maintain shape:</strong> Do not machine wash, bleach or iron. Avoid excessive soaking to preserve the cap's structured silhouette.</li><li><strong>Store with care:</strong> Keep in a cool, dry place and avoid crushing or folding the crown.</li><li><strong>Water resistance:</strong> The performance polyester fabric is designed to repel light moisture. Avoid prolonged saturation to maintain its finish and shape.</li></ul>"
+          }
+        },
+        "fold_2": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Size & fit",
+            "content": "<p>A classic silhouette, designed for comfort on and off the course.</p><ul><li><strong>One size:</strong> Adjustable, fitting a circumference of 53–63 cm.</li><li><strong>Structured 5-panel design:</strong> Maintains a clean, defined silhouette.</li><li><strong>Curved brim:</strong> Classic golf-inspired profile.</li><li><strong>Lightweight construction:</strong> Designed for comfortable, everyday wear.</li></ul><p>A timeless fit, made for the modern game.</p>"
+          }
+        },
+        "fold_3": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Shipping & returns",
+            "content": "<p>Free local delivery within Mackay, available at checkout. See our <a href=\"/policies/shipping-policy\" title=\"Shipping policy\">shipping policy</a> and <a href=\"/policies/refund-policy\" title=\"Refund policy\">refund policy</a> for everything else.</p>"
           }
         }
       },
       "block_order": [
-        "ship"
+        "fold_1",
+        "fold_2",
+        "fold_3"
       ],
       "settings": {}
     }

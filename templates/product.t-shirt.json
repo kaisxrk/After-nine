@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "fold_1": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Care & maintenance",
+            "content": "<ul><li>Cold machine wash at 30°C or below.</li><li>Wash inside out with similar colours.</li><li>Use a mild detergent.</li><li>Do not bleach or use fabric softeners.</li><li>Do not tumble dry. Line dry in the shade.</li><li>Do not iron directly over printed graphics.</li><li>Do not dry clean.</li></ul><p>For best results, wash inside out and avoid excessive heat to preserve the fabric, fit and printed design.</p>"
+          }
+        },
+        "fold_2": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Size & fit",
+            "content": "<p>A relaxed, oversized silhouette made for everyday wear. Crafted from heavyweight cotton with a structured feel, dropped shoulders and an easy drape.</p><p>Designed to be worn loose. Take your usual size for a relaxed fit, or size down for a cleaner look.</p>"
+          }
+        },
+        "fold_3": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Shipping & returns",
+            "content": "<p>Free local delivery within Mackay, available at checkout. See our <a href=\"/policies/shipping-policy\" title=\"Shipping policy\">shipping policy</a> and <a href=\"/policies/refund-policy\" title=\"Refund policy\">refund policy</a> for everything else.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "fold_1",
+        "fold_2",
+        "fold_3"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

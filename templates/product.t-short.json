@@ -1,0 +1,47 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "fold_1": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Details",
+            "content": "<p>The After Nine Essentials Polo combines premium technical fabrication with a timeless, relaxed silhouette. Designed for versatility on and off the course, delivering comfort, stretch and effortless everyday style.</p><ul><li>Midnight Navy</li><li>88% Nylon / 12% Spandex</li><li>Lightweight 175GSM plain-weave fabric</li><li>Four-way stretch for unrestricted movement</li><li>Premium technical construction</li><li>Relaxed, contemporary silhouette</li><li>Classic two-button collar</li><li>Minimal After Nine® chest branding</li><li>Subtle lower-back detailing</li></ul><p>3–4 week delivery.</p>"
+          }
+        },
+        "fold_2": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Care & maintenance",
+            "content": "<p>To preserve the quality, fit and finish of your Essentials Polo, we recommend following these care instructions.</p><ul><li>Cold machine wash at 30°C or below.</li><li>Wash inside out with similar colours.</li><li>Use a mild detergent.</li><li>Do not bleach.</li><li>Do not tumble dry. Line dry in the shade.</li><li>Do not iron directly over printed branding.</li><li>Do not dry clean.</li></ul>"
+          }
+        },
+        "fold_3": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Size & fit",
+            "content": "<p>The Essentials Polo is designed with a modern, relaxed fit, combining the comfort of contemporary streetwear with the functionality of premium golf apparel.</p><p>Featuring a slightly roomier silhouette through the chest and body, allowing unrestricted movement without compromising its clean, structured appearance.</p><ul><li>Relaxed fit</li><li>Slightly oversized silhouette</li><li>Comfortable room through the chest and shoulders</li><li>Designed for unrestricted movement</li></ul>"
+          }
+        },
+        "fold_4": {
+          "type": "collapsible",
+          "settings": {
+            "title": "Shipping & returns",
+            "content": "<p>Free local delivery within Mackay, available at checkout. See our <a href=\"/policies/shipping-policy\" title=\"Shipping policy\">shipping policy</a> and <a href=\"/policies/refund-policy\" title=\"Refund policy\">refund policy</a> for everything else.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
