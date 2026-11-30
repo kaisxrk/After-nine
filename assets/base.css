@@ -117,7 +117,8 @@ h1, h2, h3 { font-weight: 400; }
 .pdp__more[open] summary::after { content: "–"; }
 .pdp__more .rte { margin-top: 12px; color: var(--muted); }
 .pdp__desc + .pdp__more { margin-top: 32px; }
-.rte p + p, .rte ul, .rte ol { margin-top: 12px; }
+.rte > * + * { margin-top: 12px; }
+.rte li + li { margin-top: 2px; }
 .rte ul, .rte ol { padding-left: 18px; }
 .rte a { border-bottom: 1px solid currentColor; }
 .rte img { margin: 20px 0; }
