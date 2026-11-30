@@ -7,7 +7,14 @@
     "color_ink": "#161614",
     "color_muted": "#707070",
     "color_line": "#e6e6e6",
-    "color_tile": "#ffffff"
+    "color_tile": "#ffffff",
+    "shop_label_1": "All",
+    "shop_label_2": "Polos",
+    "shop_collection_2": "polos",
+    "shop_label_3": "Hats",
+    "shop_collection_3": "caps",
+    "shop_label_4": "Tees",
+    "shop_collection_4": "tees"
   },
   "presets": {
     "Default": {
@@ -18,7 +25,14 @@
       "color_ink": "#161614",
       "color_muted": "#707070",
       "color_line": "#e6e6e6",
-      "color_tile": "#ffffff"
+      "color_tile": "#ffffff",
+      "shop_label_1": "All",
+      "shop_label_2": "Polos",
+      "shop_collection_2": "polos",
+      "shop_label_3": "Hats",
+      "shop_collection_3": "caps",
+      "shop_label_4": "Tees",
+      "shop_collection_4": "tees"
     }
   }
 }

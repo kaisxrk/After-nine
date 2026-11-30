@@ -1,10 +1,10 @@
 {%- paginate collection.products by section.settings.per_page -%}
-<section class="products products--page">
-  <div class="section-head section-head--page">
-    <h1>{{ collection.title | escape }}</h1>
-    <span>{{ collection.products_count }} {{ collection.products_count | pluralize: 'piece', 'pieces' }}</span>
-  </div>
-  <div class="grid">
+<section class="listing">
+  <h1 class="visually-hidden">{{ collection.title | escape }}</h1>
+  <nav class="tabs" aria-label="Categories">
+    {% render 'shop-links', link_class: 'tabs__link', current_handle: collection.handle %}
+  </nav>
+  <div class="listing__grid">
     {%- for product in collection.products -%}
       {% render 'product-card', product: product %}
     {%- else -%}

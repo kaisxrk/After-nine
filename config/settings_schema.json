@@ -34,6 +34,75 @@
     ]
   },
   {
+    "name": "Shop menu",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "The Shop dropdown in the header and the tabs on product listing pages. Leave a collection empty to link to all products."
+      },
+      {
+        "type": "text",
+        "id": "shop_label_1",
+        "label": "Link 1 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_1",
+        "label": "Link 1 collection"
+      },
+      {
+        "type": "text",
+        "id": "shop_label_2",
+        "label": "Link 2 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_2",
+        "label": "Link 2 collection"
+      },
+      {
+        "type": "text",
+        "id": "shop_label_3",
+        "label": "Link 3 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_3",
+        "label": "Link 3 collection"
+      },
+      {
+        "type": "text",
+        "id": "shop_label_4",
+        "label": "Link 4 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_4",
+        "label": "Link 4 collection"
+      },
+      {
+        "type": "text",
+        "id": "shop_label_5",
+        "label": "Link 5 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_5",
+        "label": "Link 5 collection"
+      },
+      {
+        "type": "text",
+        "id": "shop_label_6",
+        "label": "Link 6 label"
+      },
+      {
+        "type": "collection",
+        "id": "shop_collection_6",
+        "label": "Link 6 collection"
+      }
+    ]
+  },
+  {
     "name": "Location clock",
     "settings": [
       {

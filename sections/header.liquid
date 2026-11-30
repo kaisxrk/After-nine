@@ -2,15 +2,24 @@
 {%- if template.name == 'index' and section.settings.overlay_home -%}
   {%- assign overlay = true -%}
 {%- endif -%}
+{%- assign current_handle = '' -%}
+{%- if template.name == 'collection' -%}{%- assign current_handle = collection.handle -%}{%- endif -%}
 
 <header class="header{% if overlay %} header--overlay{% else %} solid{% endif %}" id="header" data-overlay="{{ overlay }}">
   <nav class="header__nav" aria-label="Main">
+    <button type="button" class="header__shop" aria-expanded="false" aria-controls="shop-menu" data-shop-toggle>{{ section.settings.shop_label | escape }}</button>
     {%- if section.settings.menu != blank -%}
+      {%- assign shown = 1 -%}
       {%- for link in section.settings.menu.links -%}
-        <a href="{{ link.url }}"{% if forloop.index > 2 %} class="hide-sm"{% endif %}{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+        {%- liquid
+          assign title = link.title | downcase | strip
+          if link.type == 'catalog_link' or title == 'shop'
+            continue
+          endif
+          assign shown = shown | plus: 1
+        -%}
+        <a href="{{ link.url }}"{% if shown > 2 %} class="hide-sm"{% endif %}{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
       {%- endfor -%}
-    {%- else -%}
-      <a href="{{ routes.all_products_collection_url }}">Shop</a>
     {%- endif -%}
   </nav>
 
@@ -22,18 +31,32 @@
     <a href="{{ routes.search_url }}" class="hide-sm">{{ 'general.search' | t }}</a>
     <a href="{{ routes.cart_url }}" data-cart-open>{{ 'general.bag' | t }} (<span data-cart-count>{{ cart.item_count }}</span>)</a>
   </nav>
+
+  <div class="shopmenu" id="shop-menu" hidden>
+    <nav class="shopmenu__links" aria-label="Shop">
+      {% render 'shop-links', link_class: 'shopmenu__link', current_handle: current_handle %}
+    </nav>
+  </div>
 </header>
+<div class="shopmenu-scrim" data-shop-close hidden></div>
 
 {% schema %}
 {
   "name": "Header",
   "settings": [
     {
+      "type": "text",
+      "id": "shop_label",
+      "label": "Shop dropdown label",
+      "default": "Shop",
+      "info": "The dropdown links are set in Theme settings → Shop menu."
+    },
+    {
       "type": "link_list",
       "id": "menu",
-      "label": "Menu",
+      "label": "Other menu links",
       "default": "main-menu",
-      "info": "The first two links show on phones."
+      "info": "A \"Shop\" link in this menu is replaced by the dropdown. The first link after it also shows on phones."
     },
     {
       "type": "checkbox",

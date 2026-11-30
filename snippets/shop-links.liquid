@@ -1,0 +1,23 @@
+{%- comment -%}
+  Renders the shop menu links from Theme settings → Shop menu.
+  Accepts: link_class (string), current_handle (string, optional)
+{%- endcomment -%}
+{%- for i in (1..6) -%}
+  {%- liquid
+    assign label_key = 'shop_label_' | append: i
+    assign coll_key = 'shop_collection_' | append: i
+    assign label = settings[label_key]
+    assign coll = settings[coll_key]
+    if label == blank
+      continue
+    endif
+    if coll != blank
+      assign url = coll.url
+      assign handle = coll.handle
+    else
+      assign url = routes.all_products_collection_url
+      assign handle = 'all'
+    endif
+  -%}
+  <a href="{{ url }}" class="{{ link_class }}"{% if current_handle == handle %} aria-current="page"{% endif %}>{{ label | escape }}</a>
+{%- endfor -%}
