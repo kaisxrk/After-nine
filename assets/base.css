@@ -180,6 +180,18 @@ h1, h2, h3 { font-weight: 400; }
 .table th { font-weight: 400; color: var(--muted); }
 .giftcode { font: 500 20px/1 var(--sans); letter-spacing: .12em; padding: 16px 24px; border: 1px solid var(--line); }
 
+/* Contact */
+.contact__intro { color: var(--muted); max-width: 52ch; }
+.contact__form { margin-top: 40px; gap: 24px; }
+.contact__row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.stack textarea { border: 1px solid var(--line); background: none; padding: 12px; resize: vertical; outline: none; font: inherit; }
+.stack textarea:focus { border-color: var(--ink); }
+.stack input::placeholder { color: #b5b5b5; }
+.contact__form .btn { width: auto; justify-self: start; padding-inline: 40px; }
+.contact__done { font: 400 clamp(24px, 3vw, 32px)/1.2 var(--serif); padding: 24px 0; outline: none; }
+.contact__alt { margin-top: 32px; font-size: 13px; }
+@media (max-width: 800px) { .contact__row { grid-template-columns: 1fr; } .contact__form .btn { width: 100%; } }
+
 /* Footer */
 .footer { border-top: 1px solid var(--line); padding: 56px var(--gutter) 28px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; font-size: 13px; }
 .footer__h { font: 400 13px/1 var(--sans); margin-bottom: 16px; }

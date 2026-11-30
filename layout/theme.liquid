@@ -41,7 +41,7 @@
   {{ content_for_header }}
 </head>
 
-<body class="template-{{ template.name }}">
+<body class="template-{{ template.name }}{% if template.suffix %} template-{{ template.name }}-{{ template.suffix }}{% endif %}">
   <a class="skip-link" href="#main">Skip to content</a>
 
   {% section 'header' %}

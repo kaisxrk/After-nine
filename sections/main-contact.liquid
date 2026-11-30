@@ -1,0 +1,45 @@
+<section class="page contact">
+  <h1 class="page__title">{{ page.title | escape }}</h1>
+  {%- if page.content != blank -%}
+    <div class="rte contact__intro">{{ page.content }}</div>
+  {%- endif -%}
+
+  {%- form 'contact', id: 'contact-form', class: 'stack contact__form' -%}
+    {%- if form.posted_successfully? -%}
+      <p class="contact__done" role="status" tabindex="-1" autofocus>{{ section.settings.success | escape }}</p>
+    {%- else -%}
+      {%- if form.errors -%}
+        <div class="errors" role="alert">{{ form.errors | default_errors }}</div>
+      {%- endif -%}
+      <div class="contact__row">
+        <label>Name<input type="text" name="contact[name]" value="{{ form.name }}" autocomplete="name" required></label>
+        <label>Email<input type="email" name="contact[email]" value="{{ form.email }}" autocomplete="email" required></label>
+      </div>
+      <div class="contact__row">
+        <label>Phone <span class="muted">(optional)</span><input type="tel" name="contact[phone]" value="{{ form.phone }}" autocomplete="tel"></label>
+        <label>Order number <span class="muted">(optional)</span><input type="text" name="contact[order_number]" value="{{ form['order_number'] }}" placeholder="#1001"></label>
+      </div>
+      <label>Message<textarea name="contact[body]" rows="6" required>{{ form.body }}</textarea></label>
+      <button type="submit" class="btn">{{ section.settings.button | escape }}</button>
+    {%- endif -%}
+  {%- endform -%}
+
+  {%- if section.settings.email != blank or settings.social_instagram != blank -%}
+    <p class="contact__alt muted">
+      {%- if section.settings.email != blank -%}Or email <a href="mailto:{{ section.settings.email }}" class="link-line">{{ section.settings.email }}</a>{%- endif -%}
+      {%- if section.settings.email != blank and settings.social_instagram != blank %} · {% endif -%}
+      {%- if settings.social_instagram != blank -%}<a href="{{ settings.social_instagram }}" class="link-line" target="_blank" rel="noopener">Message us on Instagram</a>{%- endif -%}
+    </p>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Contact form",
+  "settings": [
+    { "type": "text", "id": "button", "label": "Button text", "default": "Send message" },
+    { "type": "text", "id": "success", "label": "Message after sending", "default": "Thanks, we've got your message and will be in touch within 1–2 business days." },
+    { "type": "text", "id": "email", "label": "Email shown under the form (optional)" }
+  ]
+}
+{% endschema %}
