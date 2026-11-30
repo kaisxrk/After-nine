@@ -64,7 +64,7 @@ h1, h2, h3 { font-weight: 400; }
 .section-head a:hover { color: var(--ink); }
 .section-head--page { padding-top: 48px; }
 .section-head--page h1 { font: 400 clamp(36px, 5vw, 64px)/1 var(--serif); }
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding-bottom: 4px; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding-bottom: 4px; }
 .card { display: block; padding-bottom: 20px; }
 .card__ph { position: relative; background: var(--tile); aspect-ratio: 4 / 5; display: grid; place-items: center; overflow: hidden; }
 .card__ph img { width: 82%; height: auto; transition: transform .8s var(--ease); }
@@ -217,7 +217,8 @@ h1, h2, h3 { font-weight: 400; }
   .header .hide-sm { display: none; }
   .header__nav { gap: 18px; }
   .wordmark { height: calc(var(--logo-h, 30px) * .8); }
-  .grid { grid-template-columns: 1fr 1fr; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card__info { flex-direction: column; gap: 4px; }
   .section-head { padding-top: 64px; }
   .statement { padding: 110px var(--gutter) 100px; }
   .pdp { grid-template-columns: 1fr; }
