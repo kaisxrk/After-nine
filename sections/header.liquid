@@ -9,16 +9,14 @@
   <nav class="header__nav" aria-label="Main">
     <button type="button" class="header__shop" aria-expanded="false" aria-controls="shop-menu" data-shop-toggle>{{ section.settings.shop_label | escape }}</button>
     {%- if section.settings.menu != blank -%}
-      {%- assign shown = 1 -%}
       {%- for link in section.settings.menu.links -%}
         {%- liquid
           assign title = link.title | downcase | strip
           if link.type == 'catalog_link' or title == 'shop'
             continue
           endif
-          assign shown = shown | plus: 1
         -%}
-        <a href="{{ link.url }}"{% if shown > 2 %} class="hide-sm"{% endif %}{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+        <a href="{{ link.url }}" class="hide-sm"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
       {%- endfor -%}
     {%- endif -%}
   </nav>
@@ -56,7 +54,7 @@
       "id": "menu",
       "label": "Other menu links",
       "default": "main-menu",
-      "info": "A \"Shop\" link in this menu is replaced by the dropdown. The first link after it also shows on phones."
+      "info": "A \"Shop\" link in this menu is replaced by the dropdown. On phones only the Shop dropdown shows; the rest are in the footer."
     },
     {
       "type": "checkbox",
