@@ -16,8 +16,8 @@
         <label>Email<input type="email" name="contact[email]" value="{{ form.email }}" autocomplete="email" required></label>
       </div>
       <div class="contact__row">
-        <label>Phone <span class="muted">(optional)</span><input type="tel" name="contact[phone]" value="{{ form.phone }}" autocomplete="tel"></label>
-        <label>Order number <span class="muted">(optional)</span><input type="text" name="contact[order_number]" value="{{ form['order_number'] }}" placeholder="#1001"></label>
+        <label><span>Phone <span class="muted">(optional)</span></span><input type="tel" name="contact[phone]" value="{{ form.phone }}" autocomplete="tel"></label>
+        <label><span>Order number <span class="muted">(optional)</span></span><input type="text" name="contact[order_number]" value="{{ form['order_number'] }}" placeholder="#1001"></label>
       </div>
       <label>Message<textarea name="contact[body]" rows="6" required>{{ form.body }}</textarea></label>
       <button type="submit" class="btn">{{ section.settings.button | escape }}</button>
